@@ -1,45 +1,41 @@
 {
-  "_説明": "テーマソングのページ（song.html）。tracks に上から順に曲を並べると track01, track02… と番号が付きます。title が曲名。background は背景画像。",
+  "_説明": "テーマソングのページ（song.html）。tracks に上から順に曲を並べると track01, track02… と番号が付きます。title が曲名、album はアルバム名、cover は曲ごとのジャケット。_保留 は今は出していない曲。",
   "heading": "イワオトキノコのうた",
   "cover": "data/art/art-001-s.jpg",
   "background": "data/song/bg.jpg",
   "tracks": [
     {
-      "title": "テーマソング",
+      "title": "イワオトキノコ",
+      "album": "秋の森の記憶",
       "src": "data/song/track01.mp3",
-      "lyrics": ""
+      "cover": "data/song/cover01-s.jpg",
+      "lyrics": "(Yeah, un, listen close now)\n秋の風が、そっと囁くもんでさ\n森の奥深く、足跡を辿って\n落ち葉を踏みしめる音、心地いいじゃん？\n見つけたんだ、静かに息づく命を\nお前をずっと、探してたんだよ\n\nイワオトキノコ！イワオトキノコ！\n(Yeah, let it shine, let it be)\nイワオトキノコ！イワオトキノコ！\n(Can you feel the groove?)\nイワオトキノコ！イワオトキノコ！\nお前が俺の、魂の光さ\n\n誰も知らない、秘密の場所でさ\n土の香りに、包まれながら\n自然の恵みに、ただただ感謝を\nこの瞬間が、何より愛おしいのさ\n\nイワオトキノコ！イワオトキノコ！\n(Sing it loud now, let it go)\nイワオトキノコ！イワオトキノコ！\n(Yeah, un, that's the sound)\nイワオトキノコ！イワオトキノコ！\nお前が俺の、魂の光さ\n\n(Let's take it higher, c'mon!)\n時が止まったような、この森の中で\n俺たちは繋がっている、魂の奥で\n(Oh, feel it in your soul, yeah!)\n\nイワオトキノコ！イワオトキノコ！\n(Let's shine together, let's go!)\nイワオトキノコ！イワオトキノコ！\n(Can you feel it? Yeah!)\nイワオトキノコ！イワオトキノコ！\nお前が俺の、魂の光さ\n\n(イワオトキノコ... oh yeah...)\n(dara... yara... that's how we do it in Shizuoka)\nまた会おうぜ、この森の中で\n(Peace and love, always...)"
+    }
+  ],
+  "_保留": [
+    {
+      "title": "テーマソング",
+      "src": "data/song/hold/old01.mp3"
     },
     {
       "title": "イワオトキノコの夜",
-      "src": "data/song/track02.mp3",
-      "lyrics": ""
+      "src": "data/song/hold/old02.mp3"
     },
     {
       "title": "足跡ひとつ",
-      "src": "data/song/track03.mp3",
-      "lyrics": ""
+      "src": "data/song/hold/old03.mp3"
     },
     {
       "title": "秘密のナイトフライト",
-      "src": "data/song/track04.mp3",
-      "lyrics": ""
+      "src": "data/song/hold/old04.mp3"
     },
     {
       "title": "土に還るしらべ",
-      "src": "data/song/track05.mp3",
-      "lyrics": ""
+      "src": "data/song/hold/old05.mp3"
     },
     {
       "title": "朝霧の記憶",
-      "src": "data/song/track06.mp3",
-      "lyrics": ""
-    },
-    {
-      "title": "イワオトキノコ",
-      "album": "秋の森の記憶",
-      "src": "data/song/track07.mp3",
-      "cover": "data/song/cover07-s.jpg",
-      "lyrics": "(Yeah, un, listen close now)\n秋の風が、そっと囁くもんでさ\n森の奥深く、足跡を辿って\n落ち葉を踏みしめる音、心地いいじゃん？\n見つけたんだ、静かに息づく命を\nお前をずっと、探してたんだよ\n\nイワオトキノコ！イワオトキノコ！\n(Yeah, let it shine, let it be)\nイワオトキノコ！イワオトキノコ！\n(Can you feel the groove?)\nイワオトキノコ！イワオトキノコ！\nお前が俺の、魂の光さ\n\n誰も知らない、秘密の場所でさ\n土の香りに、包まれながら\n自然の恵みに、ただただ感謝を\nこの瞬間が、何より愛おしいのさ\n\nイワオトキノコ！イワオトキノコ！\n(Sing it loud now, let it go)\nイワオトキノコ！イワオトキノコ！\n(Yeah, un, that's the sound)\nイワオトキノコ！イワオトキノコ！\nお前が俺の、魂の光さ\n\n(Let's take it higher, c'mon!)\n時が止まったような、この森の中で\n俺たちは繋がっている、魂の奥で\n(Oh, feel it in your soul, yeah!)\n\nイワオトキノコ！イワオトキノコ！\n(Let's shine together, let's go!)\nイワオトキノコ！イワオトキノコ！\n(Can you feel it? Yeah!)\nイワオトキノコ！イワオトキノコ！\nお前が俺の、魂の光さ\n\n(イワオトキノコ... oh yeah...)\n(dara... yara... that's how we do it in Shizuoka)\nまた会おうぜ、この森の中で\n(Peace and love, always...)"
+      "src": "data/song/hold/old06.mp3"
     }
   ]
 }
