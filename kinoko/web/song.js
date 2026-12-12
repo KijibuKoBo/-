@@ -43,8 +43,10 @@
     cur = i;
     var t = tracks[i];
     $("songTitle").textContent = t.title || trackNo(i);
-    $("songCredit").textContent = trackNo(i);
     au.src = t.src;
+    var cv = $("songCover"), src = t.cover || (cfg && cfg.cover);
+    if (src) { cv.src = src; cv.hidden = false; }
+    $("songCredit").textContent = trackNo(i) + (t.album ? "　／　" + t.album : "");
     $("songFill").style.width = "0"; $("songTime").textContent = "0:00";
     var l = $("songLyrics"), lb = $("songLyrBtn");
     l.textContent = t.lyrics || ""; l.hidden = true;
